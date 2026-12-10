@@ -33,3 +33,4 @@ Aqui reunimos pratos deliciosos criados pela equipe Nata Dev.
 - [Brownie](sobremesas/brownie.md)
 - [Bolo de Cenoura com Cobertura de Chocolate](sobremesas/bolo-de-cenoura.md)
 - [Pé de Moleque](sobremesas/pe-de-moleque.md)
+- [Cocada de Coco Tradicional](sobremesas/cocada-de-coco-tradicional.md)
