@@ -15,7 +15,7 @@ Aqui reunimos pratos deliciosos criados pela equipe Nata Dev.
 
 - [Salada Caprese](saladas/salada-caprese.md)
 - [Salada de Repolho com Cenoura](saladas/salada-de-repolho-com-cenoura.md)
-- [Salada de pepino com iogurte](saladas/salada-de-pepino-com-iogurte.md)
+- [Salada de pepino com iogurte](saladas/salada-pepino-com-iogurte.md)
 - [Costela No Forno](carnes/costela-no-forno.md)
 - [Almôndegas ao Molho](carnes/almondegas-ao-molho.md)
 - [Bife Acebolado](carnes/bife-acebolado.md)
