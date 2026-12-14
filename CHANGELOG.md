@@ -7,6 +7,12 @@ e o projeto adota o [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-14
+
+### Added
+
+- Documento de visão do produto em [`docs/PRODUCT_VISION.md`](docs/PRODUCT_VISION.md).
+
 ## [1.0.0] - 2026-12-13
 
 ### Added
@@ -26,5 +32,6 @@ e o projeto adota o [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
 - Corrigido o link da Salada de Pepino com Iogurte no menu principal ([#72](https://github.com/riquinkrl/livro-de-receitas-nataDev/pull/72)).
 
-[Unreleased]: https://github.com/riquinkrl/livro-de-receitas-nataDev/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/riquinkrl/livro-de-receitas-nataDev/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/riquinkrl/livro-de-receitas-nataDev/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/riquinkrl/livro-de-receitas-nataDev/releases/tag/v1.0.0
