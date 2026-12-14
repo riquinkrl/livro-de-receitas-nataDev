@@ -7,7 +7,7 @@ e o projeto adota o [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
 ## [Unreleased]
 
-## [1.0.0] - 2026-12-12
+## [1.0.0] - 2026-12-13
 
 ### Added
 
